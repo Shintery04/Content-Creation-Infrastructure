@@ -1,0 +1,52 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ===== أسرار ومفاتيح: ممنوع تتضاف للمستودع =====
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets.*
+credentials.*
+*token*
+!*token*.md
+
+# ===== موديلات وملفات كبيرة =====
+models/
+*.safetensors
+*.ckpt
+*.onnx
+*.gguf
+*.pt
+*.pth
+*.bin
+
+# ===== مخرجات الصوت والفيديو =====
+output/
+renders/
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.srt
+*.vtt
+
+# ===== ملفات النظام والمحرر =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
