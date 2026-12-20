@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المصادر — حكايات من التاريخ</title>
+<meta name="description" content="مصادر كل حلقة: النصوص والترجمات والمراجع اللي الحكاية اتبنت عليها.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=swap">
+<style>
+  :root{
+    --paper:#faf7f1;
+    --card:#fffdf9;
+    --ink:#1b1a17;
+    --muted:#6d6559;
+    --line:#e5dccb;
+    --gold:#a97c1f;
+    --gold-soft:#f2e7cd;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Kufi Arabic","Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;
+    font-size:17px;
+    line-height:1.9;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:44px 20px 64px}
+  header{border-bottom:2px solid var(--gold);padding-bottom:18px}
+  h1{font-size:1.55rem;line-height:1.5;margin:0 0 8px}
+  .lead{margin:0;color:var(--muted);font-size:.95rem}
+  .ep{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:22px 22px 18px;
+    margin-top:28px;
+  }
+  .ep-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+  h2{font-size:1.2rem;margin:0}
+  .badge{
+    font-size:.72rem;padding:3px 10px;border-radius:999px;
+    background:var(--gold-soft);color:#7a5a12;border:1px solid #e6d3a8;white-space:nowrap;
+  }
+  .summary{margin:10px 0 4px;color:var(--muted);font-size:.95rem}
+  h3{font-size:.85rem;color:var(--muted);font-weight:400;margin:18px 0 8px;letter-spacing:.02em}
+  ol.sources{list-style:none;margin:0;padding:0;counter-reset:s}
+  ol.sources li{
+    counter-increment:s;
+    position:relative;
+    padding:10px 34px 10px 0;
+    border-top:1px solid var(--line);
+  }
+  ol.sources li:first-child{border-top:0}
+  ol.sources li::before{
+    content:counter(s);
+    position:absolute;right:0;top:12px;
+    width:22px;height:22px;border-radius:50%;
+    background:var(--gold-soft);color:#7a5a12;
+    font-size:.72rem;line-height:22px;text-align:center;
+  }
+  .src-name{display:block;font-size:.98rem}
+  .src-note{display:block;color:var(--muted);font-size:.84rem;line-height:1.7;margin-top:2px}
+  a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(169,124,31,.35)}
+  a:hover{border-bottom-color:var(--gold)}
+  .src-link{display:inline-block;font-size:.8rem;margin-top:3px;unicode-bidi:isolate;direction:ltr}
+  .lat{unicode-bidi:isolate;direction:ltr}
+  .where{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem}
+  .where a{unicode-bidi:isolate}
+  footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+  footer a{unicode-bidi:isolate}
+  @media (max-width:480px){
+    body{font-size:16px}
+    .wrap{padding:32px 16px 48px}
+    .ep{padding:18px 16px 14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>المصادر</h1>
+    <p class="lead">كل حلقة، والمصادر اللي الحكاية اتبنت عليها. تقدر تفتحها وتقراها بنفسك.</p>
+  </header>
+
+  <!--
+    لإضافة حلقة جديدة: انسخ الـ<article> اللي تحت وغيّر العنوان والملخص والمصادر.
+    كل مصدر: اسم + سطر صغير بيقول إيه ده + اللينك.
+  -->
+
+  <article class="ep">
+    <div class="ep-head">
+      <h2>حكم ست</h2>
+      <span class="badge">قيد الإعداد</span>
+    </div>
+    <p class="summary">
+      إيزيس تتنكّر وتسأل ست يحكم في قضية ابن ومراته وبهايمه — قضية هي نفسها قضيته.
+      الحكاية من بردية «صراع حورس وست».
+    </p>
+
+    <h3>المصادر</h3>
+    <ol class="sources">
+      <li>
+        <span class="src-name">بردية تشيستر بيتي رقم ١ — النص والترجمة الإنجليزية الكاملة</span>
+        <span class="src-note">الطبعة العلمية الأصلية للحكاية <span class="lat">(Hieratic Papyri in the British Museum, Third Series)</span>.</span>
+        <a class="src-link" href="https://sacred-texts.com/book/hieratic-papyri-in-the-british-museum-third-series-volume-i/papyrus-i">sacred-texts.com</a>
+      </li>
+      <li>
+        <span class="src-name">صراع حورس وست — ترجمة إنجليزية كاملة</span>
+        <span class="src-note">ترجمة متاحة للقراءة المباشرة، مفيدة لمتابعة الأحداث بالتفصيل.</span>
+        <a class="src-link" href="https://www.touregypt.net/contendingshorusseth.htm">touregypt.net</a>
+      </li>
+      <li>
+        <span class="src-name">نص وترجمة — Mouseia</span>
+        <span class="src-note">النص مقسّم على فقرات، سهل تقارنه بترجمة تانية.</span>
+        <a class="src-link" href="https://en.mouseia.org/texts/horus-and-seth">en.mouseia.org</a>
+      </li>
+      <li>
+        <span class="src-name">شرح وسرد للحكاية — Arcana</span>
+        <span class="src-note">سياق الحكاية وشرحها، مش نص أصلي.</span>
+        <a class="src-link" href="https://arcana.asbn.jp/en/egypt/horus-and-set">arcana.asbn.jp</a>
+      </li>
+      <li>
+        <span class="src-name">صورة من البردية الأصلية</span>
+        <span class="src-note">صفحة من البردية على ويكيميديا كومنز.</span>
+        <a class="src-link" href="https://commons.wikimedia.org/wiki/File:Contendings_of_Horus_and_Seth_(CBL_Pap_1.2).jpg">commons.wikimedia.org</a>
+      </li>
+    </ol>
+
+    <div class="where">
+      <span>الحلقة على:</span>
+      <a href="https://www.youtube.com/@shintery04">يوتيوب @shintery04</a>
+      <a href="https://www.tiktok.com/@shintery04">تيك توك @shintery04</a>
+    </div>
+  </article>
+
+  <footer>
+    الصفحة دي بتتحدّث مع كل حلقة جديدة. لو لقيت مصدر فيه غلط أو ناقص، قوله في كومنتات الفيديو.
+  </footer>
+
+</div>
+</body>
+</html>
