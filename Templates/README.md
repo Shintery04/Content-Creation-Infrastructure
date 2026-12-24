@@ -10,6 +10,8 @@
 | `audio_to_video_with_subs.sh` | صورة + صوت + SRT = فيديو بترجمة محروقة | FFmpeg |
 | `audio_to_video_with_subs.py` | نفس الحاجة بـ MoviePy | `pip install moviepy` |
 | `thumbnail-template.svg` | قالب الثمبنيل ١٢٨٠×٧٢٠ | أي برنامج يفتح SVG |
+| `new_episode.py` | يعمل فولدر حلقة جديدة من القالب | Python بس |
+| `vertical_video.py` | صورة + صوت + SRT = فيديو عمودي 1080×1920 لتيك توك وشورتس | FFmpeg |
 
 ## طريقة التشغيل
 
